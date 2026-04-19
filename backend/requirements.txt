@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+pandas
+matplotlib
+azure-ai-inference
+python-dotenv
+python-multipart
+fpdf2
+openpyxl
+scikit-learn
+seaborn
+numpy
+sqlalchemy
+psycopg2-binary
+bcrypt
+pyjwt
