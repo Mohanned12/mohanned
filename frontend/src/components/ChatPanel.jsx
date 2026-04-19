@@ -3,6 +3,7 @@ import axios from 'axios';
 import { useData } from '../context/DataContext';
 import ReactMarkdown from 'react-markdown';
 import API_BASE from '../config';
+import { Send } from 'lucide-react';
 
 const ChatPanel = forwardRef(({ conversationId, modelUsed, initialSummary }, ref) => {
   const [messages, setMessages] = useState([]);
